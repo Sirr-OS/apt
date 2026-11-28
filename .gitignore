@@ -1,4 +1,5 @@
 db/
 debs/
-*.deb
 private.asc
+*.asc
+!sirros.asc
