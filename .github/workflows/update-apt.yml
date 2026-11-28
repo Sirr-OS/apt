@@ -33,8 +33,11 @@ jobs:
         run: |
           # GitHub Pages has no directory listing, so build one index.html per folder
           for d in . $(find pool dists -type d); do
-            (cd "$d" && tree -H . -L 1 --noreport --dirsfirst \
-              -T "sirrOS apt: /$d" -I index.html -o index.html)
+            p="/${d#.}"; p="${p#//}"; p="${p%/}"
+            (cd "$d" && tree -H "/apt$p" -L 1 --noreport --dirsfirst \
+              -T "sirrOS apt: ${p:-/}" -I 'index.html|conf' -o index.html)
+            # strip tree's credits footer
+            sed -i '/<hr>/,/<\/p>/d' "$d/index.html"
           done
       - name: Publish
         run: |
