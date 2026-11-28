@@ -1,0 +1,18 @@
+Origin: sirrOS
+Label: sirrOS
+Codename: trixie
+Date: Sat, 28 Nov 2026 15:55:16 UTC
+Architectures: arm64
+Components: main
+MD5Sum:
+ b2577ebeb7b3adc18d0459b1ba0d5c2a 4113 main/binary-arm64/Packages
+ 2bd9fd41dcbfd94c19b0c78a7de04530 1893 main/binary-arm64/Packages.gz
+ b2e520577f6cbc95952fc963f46be087 65 main/binary-arm64/Release
+SHA1:
+ 30f91e906406a04981904480325c9f6b3de5e54a 4113 main/binary-arm64/Packages
+ 1ff233f36ad5094c3a440dfe26d256f9eff2b8ff 1893 main/binary-arm64/Packages.gz
+ 333056926967b28c90f9666776ab6347f8128d06 65 main/binary-arm64/Release
+SHA256:
+ 9126e5a319ba04b5f40baed625ca30d0038de3d8e114fee62ab81481c4e3ff52 4113 main/binary-arm64/Packages
+ e55851033db7061d0ceec8c9d76fa9613c853ccb6029719f105a8dd0da41d904 1893 main/binary-arm64/Packages.gz
+ 1f0a12110bf41350ce4aef2e54aaecf00510326b544e9da1cf4dc3ead9d65176 65 main/binary-arm64/Release

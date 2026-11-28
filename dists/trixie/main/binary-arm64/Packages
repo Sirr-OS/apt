@@ -1,0 +1,111 @@
+Package: phosh-pam-duress
+Version: 1
+Architecture: arm64
+Maintainer: Sirr_Org
+Depends: libpam0g, libssl3
+Recommends: libpam-runtime
+Homepage: https://github.com/Sirr-os/phosh-pam-duress
+Priority: optional
+Section: admin
+Filename: pool/main/p/phosh-pam-duress/phosh-pam-duress_1_arm64.deb
+Size: 13260
+SHA256: 08122fb3d120d7245afddd2375fff31eddcf4574016bb6f6edba9918a0dd77b4
+SHA1: 4dbdb166274a9d67688035a4225c99fe1386a678
+MD5sum: 97b6e43d388d0efd9421502e89c84667
+Description: PAM duress module - authenticate under coercion
+ pam_duress is a PAM module that allows a system administrator to
+ define a duress password. When a user authenticates with the duress
+ password instead of their real password, the PAM session succeeds
+ (to avoid alerting an attacker), while silently executing a
+ configurable script in the background.
+ . 
+ This package includes:
+  - pam_duress.so  (PAM shared module, /lib/security/)
+  - duress_sign    (utility to sign duress scripts)
+  - pam_test       (testing utility for PAM stacks)
+
+Package: plymouth-theme-sirros
+Version: 1.1
+Architecture: all
+Maintainer: Commander-Z3R0
+Installed-Size: 296
+Depends: plymouth, plymouth-label
+Provides: plymouth-theme
+Homepage: https://github.com/Sirr-OS/plymouth-theme-mobian
+Priority: optional
+Section: misc
+Filename: pool/main/p/plymouth-theme-sirros/plymouth-theme-sirros_1.1_all.deb
+Size: 233206
+SHA256: ebb05182849d7fec379f2d7927f9b4c9db2e45e1f9debe467cedef7c664e5e07
+SHA1: d4e233807479638f62cd3c6d2c25862b6079880b
+MD5sum: 3a0c64bd998ead9966d38f4dc820530c
+Description: boot animation, logger and I/O multiplexer - SirrOS theme
+ Plymouth provides a boot-time I/O multiplexing framework - the most obvious
+ use for which is to provide an attractive graphical animation in place of
+ the text messages that normally get shown during boot. (The messages are
+ instead redirected to a logfile for later viewing.) However, in event-driven
+ boot systems Plymouth can also usefully handle user interaction such as
+ password prompts for encrypted file systems.
+ .
+ This package provides the default SirrOS theme.
+
+Package: privacy-conf
+Version: 1.0.0
+Architecture: arm64
+Maintainer: Commander-Z3R0 <commander.Z3R0@proton.me>
+Depends: network-manager, dnscrypt-proxy
+Priority: optional
+Section: net
+Filename: pool/main/p/privacy-conf/privacy-conf_1.0.0_arm64.deb
+Size: 11368
+SHA256: 2158fcc34aabe4043afc32aa43b5b63ea48ade91dfce9585cab9fee10385e47a
+SHA1: 86731d5a517e19cb2208ce77da701fa6dc75c022
+MD5sum: fef8d8ca2c00bfb0d30ef2b2bebedc3c
+Description: Privacy and DNS hardening configuration for Sirr OS
+ This package provides default configurations for dnscrypt-proxy, 
+ NetworkManager, and resolv.conf to enforce localhost DNS usage.
+
+Package: sirrat
+Version: 1.0.0
+Architecture: arm64
+Depends: atinout, polkitd, pkexec
+Maintainer: Commander-Z3R0 <commander.Z3R0@proton.me>
+Priority: optional
+Section: utils
+Filename: pool/main/s/sirrat/sirrat_1.0.0_arm64.deb
+Size: 372840
+SHA256: f3a61f517f219201bdd7a84c4a84ac623e57ae1529749076ecdb1c200b020a4a
+SHA1: 384cb862e8823c099af9f7cbca68d00614bc765a
+MD5sum: 6340c68bacace1574b26d05d78f895d8
+Description: SirrAT modem management tool
+ A lightweight, terminal-based modem management tool
+ designed for SirrOS.
+
+Package: sirrluks
+Version: 1.0.0
+Architecture: arm64
+Depends: python3, python3-gi, polkitd, pkexec
+Maintainer: Commander-Z3R0 <commander.Z3R0@proton.me>
+Priority: optional
+Section: utils
+Filename: pool/main/s/sirrluks/sirrluks_1.0.0_arm64.deb
+Size: 372296
+SHA256: 525519e42c12e8145d17b7cba0893633e321ed2efb8d51fbc58fdce5a8aade88
+SHA1: 82ea86d6e2a6902de8d9699795c6274a5be3a069
+MD5sum: ca5084ec48c97eaf5b1f387af692d16a
+Description: SirrOS LUKS password changer
+ A simple CLI tool to change the disk encryption password on SirrOS.
+
+Package: sirros-theme
+Version: 1.0
+Architecture: all
+Maintainer: Sirr_Org
+Priority: optional
+Section: themes
+Filename: pool/main/s/sirros-theme/sirros-theme_1.0_all.deb
+Size: 5677226
+SHA256: 2fc96155805a1cb4940cfca70d8c73c5b101f626639267dc5bb9c2499a294e61
+SHA1: eb1bb46a06ebfdc1bea24337309edab561e2523d
+MD5sum: dc74301920c7b636448e716ef82281e7
+Description: Theme for Sirr_OS
+
