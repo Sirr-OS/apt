@@ -9,8 +9,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - run: sudo apt-get update && sudo apt-get install -y reprepro
+      - uses: actions/checkout@v5
+      - run: sudo apt-get update && sudo apt-get install -y reprepro tree
       - uses: crazy-max/ghaction-import-gpg@v6
         with:
           gpg_private_key: ${{ secrets.GPG_PRIVATE_KEY }}
@@ -29,10 +29,18 @@ jobs:
           rm -rf pool dists db
           for d in debs/*.deb; do reprepro -b . includedeb trixie "$d"; done
           rm -rf debs db
+      - name: Generate directory indexes
+        run: |
+          # GitHub Pages has no directory listing, so build one index.html per folder
+          for d in . $(find pool dists -type d); do
+            (cd "$d" && tree -H . -L 1 --noreport --dirsfirst \
+              -T "sirrOS apt: /$d" -I index.html -o index.html)
+          done
       - name: Publish
         run: |
           git config user.name "sirros-bot"
           git config user.email "sirros-bot@users.noreply.github.com"
-          git add -A pool dists
+          # -f: add pool files even if .gitignore matches them
+          git add -f -A pool dists index.html
           git diff --cached --quiet || git commit -m "Update packages $(date -u +%F)"
           git push
