@@ -1,0 +1,6 @@
+Origin: sirrOS
+Label: sirrOS
+Codename: trixie
+Architectures: arm64
+Components: main
+SignWith: 7948F31A32D0B533365A34B9AFA6B50EFDFAC8D3

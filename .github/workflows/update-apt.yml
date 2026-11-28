@@ -1,0 +1,38 @@
+name: Update apt repo
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 4 * * *"   # daily at 04:00 UTC
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y reprepro
+      - uses: crazy-max/ghaction-import-gpg@v6
+        with:
+          gpg_private_key: ${{ secrets.GPG_PRIVATE_KEY }}
+          passphrase: ${{ secrets.GPG_PASSPHRASE }}
+      - name: Download latest releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p debs
+          for r in privacy-conf plymouth-theme-sirros SirrAT SirrLuks sirros-theme phosh-pam-duress; do
+            gh release download -R Sirr-OS/$r -p '*.deb' -D debs --clobber
+          done
+          ls -l debs
+      - name: Rebuild repo
+        run: |
+          rm -rf pool dists db
+          for d in debs/*.deb; do reprepro -b . includedeb trixie "$d"; done
+          rm -rf debs db
+      - name: Publish
+        run: |
+          git config user.name "sirros-bot"
+          git config user.email "sirros-bot@users.noreply.github.com"
+          git add -A pool dists
+          git diff --cached --quiet || git commit -m "Update packages $(date -u +%F)"
+          git push

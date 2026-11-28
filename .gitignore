@@ -1,0 +1,4 @@
+db/
+debs/
+*.deb
+private.asc
