@@ -50,17 +50,17 @@ Description: boot animation, logger and I/O multiplexer - SirrOS theme
  This package provides the default SirrOS theme.
 
 Package: privacy-conf
-Version: 1.0.0
+Version: 1.2.0
 Architecture: arm64
 Maintainer: Commander-Z3R0 <commander.Z3R0@proton.me>
 Depends: network-manager, dnscrypt-proxy
 Priority: optional
 Section: net
-Filename: pool/main/p/privacy-conf/privacy-conf_1.0.0_arm64.deb
-Size: 11368
-SHA256: 2158fcc34aabe4043afc32aa43b5b63ea48ade91dfce9585cab9fee10385e47a
-SHA1: 86731d5a517e19cb2208ce77da701fa6dc75c022
-MD5sum: fef8d8ca2c00bfb0d30ef2b2bebedc3c
+Filename: pool/main/p/privacy-conf/privacy-conf_1.2.0_arm64.deb
+Size: 10380
+SHA256: 17b169b52c5b7ea360bf26d9c4902f6ae5fcb3366c994601f7ac244d1e221f5f
+SHA1: 4c44e7bf854cd5723e582c4eb2fbb74378482fe9
+MD5sum: d8299fc89faa5a4c06a56db3815aaf45
 Description: Privacy and DNS hardening configuration for Sirr OS
  This package provides default configurations for dnscrypt-proxy, 
  NetworkManager, and resolv.conf to enforce localhost DNS usage.
