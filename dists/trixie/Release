@@ -1,18 +1,18 @@
 Origin: sirrOS
 Label: sirrOS
 Codename: trixie
-Date: Mon, 21 Dec 2026 11:31:49 UTC
+Date: Tue, 22 Dec 2026 11:00:00 UTC
 Architectures: arm64
 Components: main
 MD5Sum:
- f457f46eecdcf06ac5f05b6bfb1a1d6a 4113 main/binary-arm64/Packages
- ba3d406cac684d6b8ad7773496584009 1902 main/binary-arm64/Packages.gz
+ 090e0d0b4e91ab8266de6f4a9bdf70c5 4113 main/binary-arm64/Packages
+ a921769b552a521804d3c1cc91859b7d 1898 main/binary-arm64/Packages.gz
  b2e520577f6cbc95952fc963f46be087 65 main/binary-arm64/Release
 SHA1:
- e2db689730e5335d5ffb0719c7eb2e1d586e9cac 4113 main/binary-arm64/Packages
- b1d5f57b038e08bf1b78e58888b14be29603cd3b 1902 main/binary-arm64/Packages.gz
+ 0e195b38b551b955250d9b4a4fb6310d8d318715 4113 main/binary-arm64/Packages
+ e30c4b9f96aa412f4895954af34312620a3df119 1898 main/binary-arm64/Packages.gz
  333056926967b28c90f9666776ab6347f8128d06 65 main/binary-arm64/Release
 SHA256:
- 99b9e735145c2c6a61166857b596c04bd40bd9b09619b42176f24e688803482f 4113 main/binary-arm64/Packages
- eb85fed1ea38d678651fb0c75b810488bfbeec609c2aed52b6a69897894a507a 1902 main/binary-arm64/Packages.gz
+ dd3ffb1775d5b511a47b879176188ea03338f1e0bf8a24ff38e2635b80bdc2aa 4113 main/binary-arm64/Packages
+ 9b2d595a7f44235069872d63403f1e46be9041a0b5c88da2d936a87634bd49f3 1898 main/binary-arm64/Packages.gz
  1f0a12110bf41350ce4aef2e54aaecf00510326b544e9da1cf4dc3ead9d65176 65 main/binary-arm64/Release

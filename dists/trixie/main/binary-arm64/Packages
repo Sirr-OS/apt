@@ -8,10 +8,10 @@ Homepage: https://github.com/Sirr-os/phosh-pam-duress
 Priority: optional
 Section: admin
 Filename: pool/main/p/phosh-pam-duress/phosh-pam-duress_1_arm64.deb
-Size: 13260
-SHA256: 08122fb3d120d7245afddd2375fff31eddcf4574016bb6f6edba9918a0dd77b4
-SHA1: 4dbdb166274a9d67688035a4225c99fe1386a678
-MD5sum: 97b6e43d388d0efd9421502e89c84667
+Size: 14302
+SHA256: 8d9dbf138d1f1edb2e1d641e207d8067ad74631d807d6023428a5afeb898c533
+SHA1: fa227c49e028583e92f934244a119b66598f9fdd
+MD5sum: 1696968e311f9227ceb9339809cf3cba
 Description: PAM duress module - authenticate under coercion
  pam_duress is a PAM module that allows a system administrator to
  define a duress password. When a user authenticates with the duress
