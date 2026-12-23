@@ -4,7 +4,7 @@ Hash: SHA512
 Origin: sirrOS
 Label: sirrOS
 Codename: trixie
-Date: Tue, 22 Dec 2026 11:00:00 UTC
+Date: Wed, 23 Dec 2026 11:11:09 UTC
 Architectures: arm64
 Components: main
 MD5Sum:
@@ -21,17 +21,17 @@ SHA256:
  1f0a12110bf41350ce4aef2e54aaecf00510326b544e9da1cf4dc3ead9d65176 65 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEeUjzGjLQtTM2WjS5r6a1Dv36yNMFAmsqWDAACgkQr6a1Dv36
-yNNs9RAAjWQ+cKP7/S5n/+81PgfzxmsrncbwU3iL5sTsbzrIWPgpfcEjpIp8w8KZ
-rZDIwHqIKgniT5WLUFPcXy3U9nV2od26fIeStwgbsWOCA4FuktHOpK1+v4nKjrkx
-ZYketExXd2JyBNnhQ4uN4t6RFtYyMudJ29UzBq6Zq9bRZew1f8PNwRMYNlfcCL7o
-wrgUu6Wevmn/PCrcyt5qYwJ9DGZYyqau83rU3Sw2lQV+f1Wmw5pAdhG4dVmf191H
-yk+LjWz08bztEhDduiAmPTNQyOxQ8NTkmI5V9v3xttugsr4jIX7TPMrYx1PzVHqE
-nF07GQLb9tG2Yp51lFIoUTLGotXlAKmz0ytWssy4dmikiKVtnP+k9TVbig8phe4A
-nHQ0GegYgBiVeriABlnFraN8SRjIsBlnO0jwHQrfuXGk7sB2kHzaSug/TC+WqfNq
-ULuxPOBMab38sbiI/zt4QDVIIexnxyqEg+M/hIrKDxxVsJz9oWuLHQ2juemA/26X
-wTMZAlX11u0bX/c9b8lrvmEZrEUm5r7uHbjzJCLwpqwTGdcgmow8wPjgxbOP4DZl
-pw6aatjKM3rQKmgEnM+9QWdJbrJEKTtJfn7VNF4hVnC2WiFWw9N5lq57tXfUoc2z
-RvLUkYX68PE5iJ0laAFQkaAzPzxgYal/bkFGUaWOe/aDYj6U2yo=
-=nKj3
+iQIzBAEBCgAdFiEEeUjzGjLQtTM2WjS5r6a1Dv36yNMFAmsrrE4ACgkQr6a1Dv36
+yNO8DQ//fjXFrwGzU8ttiYeGyQ7vl2QM6nGqtlvxbpV0Nnws1/CDiHNjqsU0iJoG
+sE1mNMMuR3088HC+wC/+UUaKxOvUA6WwYvAY8wgsJUNpnpU2LSpWFtPcYXfFVKb/
+A5M/BmwRPQOQ0LheGkeY3mO8n4zdZJsEDeeswoXFLV1lD438ot5wSKvrSzuUWTai
+aZ1YnqxTk+utd2kIUOawP++/zj/loVjlcZfLJaqYrIHQ11/gUwsH/WnWJ1wgYBPo
+hPoQgBvbstkQAWjcKnFGDgfftlvIIYmjtToNb+MITPTC1+sg9nuTfk9ccEw67ovF
+0YkZw7kwiR36a1zO1cKdQvJ8Uain822Xf280/khUajW5JtxLhFh0EJaaSg4yYs1Y
+0kIpUhIHUebVaHR/8Cc7bQHgArVECDfFIkJLgmzmKSjekL+HSqxiJopqXAiHqvV3
+RWBBEgRP9iPl9kcw/rOrxhgOFQTKq4xujDlklPZdkXBzA99VEg8oGk+rd9cqDkfk
+5y1MFK+lo/Pf8k/H2bgnEe4aeJWlvZQdZnnmTm6hSdyh5azX2X8XZZwq7nNZ6gy9
+YTOjb1jz/Gck8iDm3R4y4N4G7j7U4ImEh3xVBFrZr3P1Q4NOg6Z0pEZDPg5LaqDQ
+Mdp6nK2wb08ttYSOI7+Dz8eZFtsVn93Wi+waBO1zyWDdhlSG1hU=
+=hhn6
 -----END PGP SIGNATURE-----
